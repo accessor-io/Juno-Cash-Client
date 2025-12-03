@@ -1,0 +1,31 @@
+# Git attributes for consistent line endings
+* text=auto
+
+# Shell scripts
+*.sh text eol=lf
+
+# Windows scripts
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Source code
+*.py text eol=lf
+*.c text eol=lf
+*.h text eol=lf
+
+# Documentation
+*.md text eol=lf
+*.txt text eol=lf
+
+# Config files
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# Binary files
+*.dmg binary
+*.deb binary
+*.rpm binary
+*.exe binary
+*.zip binary
+*.tar.gz binary

@@ -1,0 +1,24 @@
+{
+  "name": "juno-cash-installer",
+  "display_name": "Juno Cash Installation Wizard",
+  "version": "1.0.0",
+  "description": "Cross-platform graphical installation wizard for Juno Cash",
+  "author": "Juno Cash Team",
+  "license": "MIT",
+  "homepage": "https://github.com/junocash/junocash",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/junocash/junocash-installer.git"
+  },
+  "platforms": [
+    "darwin",
+    "linux",
+    "windows"
+  ],
+  "architectures": [
+    "x86_64",
+    "arm64"
+  ],
+  "build_date": "",
+  "build_commit": ""
+}

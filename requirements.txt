@@ -1,0 +1,11 @@
+# Juno Cash Installer Requirements
+# Python 3.6+ is required
+
+# GUI Framework (tkinter is usually included with Python)
+# If tkinter is not available, install python3-tk on Linux:
+#   Ubuntu/Debian: sudo apt-get install python3-tk
+#   Fedora: sudo dnf install python3-tkinter
+#   Arch: sudo pacman -S tk
+
+# No external dependencies required - uses only Python standard library
+# Optional: For better password generation, secrets module is used (Python 3.6+)
